@@ -1,0 +1,38 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large Datasets & Caches
+data/
+dataset/
+datasets/
+Flickr8k/
+flickr8k/
+*.zip
+*.tar.gz
+*.tar
+flickr8k_features.pkl
+last_caption_model.pth
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.key
+*.pem
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

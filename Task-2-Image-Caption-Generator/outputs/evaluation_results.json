@@ -1,0 +1,10 @@
+{
+  "checkpoint": "C:\\Users\\isaac\\.gemini\\antigravity\\scratch\\image-caption-generator\\checkpoints\\caption_model.pth",
+  "epoch": 11,
+  "split": "test",
+  "bleu_1": 0.5994,
+  "bleu_2": 0.4235,
+  "bleu_3": 0.2896,
+  "bleu_4": 0.1989,
+  "num_images": 800
+}
