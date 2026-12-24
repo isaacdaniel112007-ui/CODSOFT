@@ -1,0 +1,3 @@
+# AI Tic-Tac-Toe uses Python's built-in standard library only (tkinter, dataclasses, math, time, unittest).
+# Requires Python 3.9+ with Tkinter support (included in standard Windows/macOS Python installers;
+# on Debian/Ubuntu Linux install `python3-tk` if not already present).

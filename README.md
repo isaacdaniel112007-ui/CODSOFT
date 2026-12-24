@@ -14,6 +14,15 @@ This repository contains the Artificial Intelligence internship tasks completed 
 
 ---
 
+### Task 2: AI Tic-Tac-Toe Game
+- **Folder:** [Task-2-AI-Tic-Tac-Toe](./Task-2-AI-Tic-Tac-Toe)
+- **Entry Point:** [main.py](./Task-2-AI-Tic-Tac-Toe/main.py)
+- **Documentation:** [Task 2 README](./Task-2-AI-Tic-Tac-Toe/README.md)
+- **Description:** An unbeatable dark-themed **Tic-Tac-Toe** desktop GUI application built with Tkinter, powered by a deterministic **Minimax** AI agent optimized with **Alpha-Beta Pruning**, live search telemetry, winning-line highlights, and persistent session scoreboards.
+- **Technologies:** Python, Tkinter, Minimax Algorithm, Alpha-Beta Pruning
+
+---
+
 ### Task 3: AI Image Caption Generator
 - **Folder:** [Task-3-Image-Caption-Generator](./Task-3-Image-Caption-Generator)
 - **Entry Point:** [app.py](./Task-3-Image-Caption-Generator/app.py)
@@ -29,6 +38,14 @@ This repository contains the Artificial Intelligence internship tasks completed 
 CODSOFT/
 ├── Task-1-Chatbot/
 │   └── chatbot.py
+├── Task-2-AI-Tic-Tac-Toe/
+│   ├── main.py
+│   ├── game.py
+│   ├── ai.py
+│   ├── requirements.txt
+│   ├── README.md
+│   ├── assets/
+│   └── tests/
 ├── Task-3-Image-Caption-Generator/
 │   ├── app.py
 │   ├── config.py
