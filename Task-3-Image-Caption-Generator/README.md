@@ -1,6 +1,6 @@
-# AI Image Caption Generator
+# AI Image Caption Generator (CODSOFT Task 3)
 
-An end-to-end Deep Learning application that generates natural-language descriptions for uploaded images by combining **Computer Vision (ResNet50)** and **Natural Language Processing (LSTM)** in a dark-themed **Streamlit** web dashboard.
+An end-to-end Deep Learning application for **CODSOFT Internship — Task 3** that generates natural-language descriptions for uploaded images by combining **Computer Vision (ResNet50)** and **Natural Language Processing (LSTM)** in a dark-themed **Streamlit** web dashboard.
 
 ---
 
@@ -76,7 +76,7 @@ Generated Caption
 ## 5. Project Folder Structure
 
 ```text
-image-caption-generator/
+Task-3-Image-Caption-Generator/
 │
 ├── .gitignore
 ├── .streamlit/
@@ -118,7 +118,7 @@ image-caption-generator/
 
 1. **Navigate to the project directory:**
    ```powershell
-   cd image-caption-generator
+   cd Task-3-Image-Caption-Generator
    ```
 
 2. **Create a virtual environment:**
